@@ -8,7 +8,7 @@ It is the Python counterpart of [java-multithreaded-webserver](https://github.co
 
 - A `ThreadPoolExecutor` handles connections (32 worker threads by default).
 - Hand-written HTTP/1.1 parser: request line and headers.
-- `GET` and `HEAD` methods. Any other method returns `405`.
+- `GET` and `HEAD` methods. Any other method returns `501`.
 - Static file serving with MIME type detection and percent-decoding of URLs (`%20`, etc.).
 - Files are streamed to the client in chunks (`file_buffer_size`), so large files are never loaded into memory.
 - Hidden files and directories (names starting with `.`, or flagged as hidden on Windows) are never served or listed: they return `404`.

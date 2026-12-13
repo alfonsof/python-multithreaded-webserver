@@ -16,7 +16,7 @@ It is the Python counterpart of [java-multithreaded-webserver](https://github.co
 - Directories requested without a trailing slash are redirected with `301`.
 - Path traversal protection (`../`): paths escaping the document root return `403`.
 - Per-connection timeout (`408 Request Timeout` if the request does not arrive in time) and header size limit.
-- Status codes: `200`, `301`, `400`, `403`, `404`, `405`, `408` and `500`.
+- Status codes: `200`, `301`, `400`, `403`, `404`, `408`, `500` and `501`.
 - Configuration through `webserver.ini` (port, document root, threads, timeouts and logging), with command-line overrides.
 - Detailed logging to the console and to the `logs/` directory (rotating files, configurable console level).
 - Unit test suite (`unittest`, no dependencies).
@@ -166,13 +166,6 @@ If you prefer `pytest`, it discovers and runs the same tests with `pytest`.
 - On `Ctrl+C` the server waits for requests in progress (at most `socket_timeout` seconds for a stalled client) before exiting.
 - Hidden files are always blocked, including useful ones such as `.well-known/`.
 
-## Ideas for extending it
-
-- `keep-alive` support.
-- An option to serve hidden paths such as `.well-known/`.
-- Cache headers (`Last-Modified`, `ETag`).
-- A routing system and `POST` support.
-
 ## License
 
-MIT
+This code is released under the MIT License. See LICENSE file.

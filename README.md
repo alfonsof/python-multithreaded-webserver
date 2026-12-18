@@ -2,7 +2,10 @@
 
 A multithreaded static web server written in Python, using only the standard library (`socket` and `concurrent.futures`). It was built as an exercise to understand how HTTP works under the hood: sockets, request parsing, concurrency and resource management.
 
-It is the Python counterpart of [java-multithreaded-webserver](https://github.com/alfonsof/java-multithreaded-webserver)
+This project is the Python counterpart of the multithreaded static web server family, alongside:
+
+- [java-multithreaded-webserver](https://github.com/alfonsof/java-multithreaded-webserver) — Java implementation
+- [go-webserver](https://github.com/alfonsof/go-webserver) — Go implementation
 
 ## Features
 

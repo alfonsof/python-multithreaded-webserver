@@ -26,8 +26,8 @@ This project is the Python counterpart of the multithreaded static web server fa
 
 ## Requirements
 
-- Python 3.8 or later.
-- No external dependencies.
+- **Python**: 3.8 or later.
+- **Packages**: standard library only; no third-party Python packages or external binaries required.
 
 ## Usage
 
